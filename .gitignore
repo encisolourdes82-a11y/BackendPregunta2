@@ -2,3 +2,4 @@ node_modules/
 dataset/
 uploads/
 .env
+.DS_Store
